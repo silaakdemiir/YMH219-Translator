@@ -7,8 +7,14 @@ namespace YMH219_Translator
 {
     public class CeviriServisi
     {
-       
+
         private HttpClient istemci = new HttpClient();
+
+        public CeviriServisi()
+        {
+            // 10 saniyede cevap gelmezse istek iptal olsun
+            istemci.Timeout = TimeSpan.FromSeconds(10);
+        }
         public async Task<string> CevirAsync(string metin, string kaynakDil, string hedefDil)
         {
            
