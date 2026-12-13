@@ -12,7 +12,7 @@
 Ek bir NuGet paketi kullanılmamıştır.
 
 ## Kurulum ve Çalıştırma
-1. Depoyu indirin: `git clone https://github.com/KULLANICI_ADIN/YMH219-Translator.git`
+1. Depoyu indirin: `git clone https://github.com/silaakdemiir/YMH219-Translator.git`
 2. `YMH219-Translator.slnx` dosyasını Visual Studio ile açın.
 3. F5 ile çalıştırın.
 4. Uygulama internet bağlantısı gerektirir.
